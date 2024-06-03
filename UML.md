@@ -1,1 +1,0 @@
-[![](file:///D:/Imagens/UML_JogoDaForca.png)](https://prnt.sc/kbvuS7ONm3gs)
